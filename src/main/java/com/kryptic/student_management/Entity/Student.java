@@ -24,7 +24,7 @@ public class Student {
     private Long id;
     private String firstName;
     private String lastName;
-    private int phoneNumber;
+    private String phoneNumber;
     private int rollNo;
     private String email;
     private String password;
